@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>HolyOS Wiki</title>
+<style>body{font-family:sans-serif;max-width:800px;margin:30px auto;padding:0 15px;color:#222}
+h1,h2{color:#1793d1} code{background:#ecf2f5;padding:2px 5px}</style></head><body>
+<header style="background:#333;color:#fff;padding:10px 20px;display:flex;gap:25px;align-items:center;margin:-30px -15px 25px">
+<b style="font-size:22px">HolyOS</b>
+<a style="color:#ccc;text-decoration:none;font-size:14px" href="index.html">Ana Sayfa</a>
+<a style="color:#ccc;text-decoration:none;font-size:14px" href="paketler.html">Paketler</a>
+<a style="color:#ccc;text-decoration:none;font-size:14px" href="indir.html">İndir</a>
+<a style="color:#ccc;text-decoration:none;font-size:14px" href="wiki.html">Wiki</a></header>
+<h1>Kurulum Rehberi</h1>
+<h2>Gereksinimler</h2>
+<ul><li>x86_64 bilgisayar, UEFI</li><li>İnternet bağlantısı (zorunlu)</li><li>En az 20 GB disk</li></ul>
+<h2>Adımlar</h2>
+<ol><li>ISO'yu indir, SHA256'yı doğrula</li>
+<li>USB'ye yaz: <code>dd if=HolyOS-0.1-x86_64.iso of=/dev/sdX bs=4M status=progress</code></li>
+<li>USB'den başlat, kurulum sihirbazını takip et</li>
+<li>Yeniden başlat, USB'yi çıkar</li></ol>
+<h2>Sistem</h2>
+<p>Paket yöneticisi: Portage<br>Init: systemd<br>Taban: Gentoo</p>
+</body></html>
